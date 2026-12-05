@@ -37,7 +37,7 @@ export const chartData = [
   { day: '16 Okt', masuk: 36, keluar: 21 },
 ]
 export const initialUsers = [
-  { id: 1, name: 'Alya Ramadhani', email: 'alya@kopiin.id', role: 'Admin', status: 'Aktif' },
+  { id: 1, name: 'Muhammad Nadhif', email: 'Nadhif@kopiin.id', role: 'Admin', status: 'Aktif' },
   { id: 2, name: 'Raka Pratama', email: 'raka@kopiin.id', role: 'Petugas', status: 'Aktif' },
   { id: 3, name: 'Nadia Putri', email: 'nadia@kopiin.id', role: 'Petugas', status: 'Aktif' },
   { id: 4, name: 'Dimas Saputra', email: 'dimas@kopiin.id', role: 'Pemilik', status: 'Aktif' },
